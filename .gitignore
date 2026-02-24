@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Hardhat / Forge
+cache/
+artifacts/
+out/
+lib/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build outputs
+frontend/build/
+frontend/dist/
+frontend/.vite/
+
+# Test coverage
+coverage/
+lcov.info
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Temporary files
+*.tmp
+temp/
